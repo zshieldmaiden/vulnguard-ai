@@ -1,0 +1,1 @@
+CVE-2024-1010,2.1,0.01,LOCAL,HIGH,HIGH,no,Minor memory leak in background process

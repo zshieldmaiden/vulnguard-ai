@@ -1,0 +1,14 @@
+type,name,url,version
+android,com.instagram.android,,
+android,com.whatsapp,,
+web,Facebook,https://facebook.com,
+web,Twitter,https://twitter.com,
+python,django,,3.2.0
+python,flask,,2.0.1
+python,requests,,2.25.1
+npm,react,,18.0.0
+npm,express,,4.17.1
+docker,ubuntu,latest,
+docker,nginx,alpine,
+github,tensorflow,https://github.com/tensorflow/tensorflow,
+github,kubernetes,https://github.com/kubernetes/kubernetes,

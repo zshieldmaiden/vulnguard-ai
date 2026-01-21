@@ -1,0 +1,165 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-01-20T15:31:18.325323",
+  "total_blocks": 3,
+  "total_records": 12,
+  "blocks": [
+    {
+      "index": 0,
+      "timestamp": "2026-01-20T15:31:18.323687",
+      "cve_records": [
+        {
+          "cve_id": "GENESIS",
+          "message": "CVE Blockchain initialized",
+          "timestamp": "2026-01-20T15:31:18.323697"
+        }
+      ],
+      "previous_hash": "0",
+      "hash": "b63000538bd7fc24ead6751a69fdc962f0bdefc7305c735f21bb35f2ece9e61e",
+      "nonce": 0,
+      "record_count": 1
+    },
+    {
+      "index": 1,
+      "timestamp": "2026-01-20T15:31:18.324442",
+      "cve_records": [
+        {
+          "cve_id": "CVE-2021-44228",
+          "cvss_score": 10.0,
+          "epss_score": 0.97,
+          "exploitability_score": 95.2,
+          "metadata": {},
+          "prediction_confidence": 0.95,
+          "priority_level": "CRITICAL",
+          "risk_assessment": "Actively exploited (Log4Shell)",
+          "timestamp": "2026-01-20T15:31:18.324019"
+        },
+        {
+          "cve_id": "CVE-2021-22911",
+          "cvss_score": 9.8,
+          "epss_score": 0.78,
+          "exploitability_score": 88.9,
+          "metadata": {},
+          "prediction_confidence": 0.92,
+          "priority_level": "CRITICAL",
+          "risk_assessment": "Fortinet RCE",
+          "timestamp": "2026-01-20T15:31:18.324079"
+        },
+        {
+          "cve_id": "CVE-2021-21224",
+          "cvss_score": 8.8,
+          "epss_score": 0.45,
+          "exploitability_score": 64.6,
+          "metadata": {},
+          "prediction_confidence": 0.87,
+          "priority_level": "HIGH",
+          "risk_assessment": "Chrome RCE",
+          "timestamp": "2026-01-20T15:31:18.324124"
+        },
+        {
+          "cve_id": "CVE-2020-1938",
+          "cvss_score": 9.8,
+          "epss_score": 0.65,
+          "exploitability_score": 84.5,
+          "metadata": {},
+          "prediction_confidence": 0.9,
+          "priority_level": "CRITICAL",
+          "risk_assessment": "Tomcat disclosure",
+          "timestamp": "2026-01-20T15:31:18.324164"
+        },
+        {
+          "cve_id": "CVE-2019-2725",
+          "cvss_score": 9.8,
+          "epss_score": 0.5,
+          "exploitability_score": 52.8,
+          "metadata": {},
+          "prediction_confidence": 0.85,
+          "priority_level": "HIGH",
+          "risk_assessment": "WebLogic RCE",
+          "timestamp": "2026-01-20T15:31:18.324203"
+        },
+        {
+          "cve_id": "CVE-2023-1234",
+          "cvss_score": 7.5,
+          "epss_score": 0.32,
+          "exploitability_score": 45.0,
+          "metadata": {},
+          "prediction_confidence": 0.75,
+          "priority_level": "MEDIUM",
+          "risk_assessment": "Generic vulnerability",
+          "timestamp": "2026-01-20T15:31:18.324242"
+        },
+        {
+          "cve_id": "CVE-2023-5678",
+          "cvss_score": 6.2,
+          "epss_score": 0.15,
+          "exploitability_score": 28.5,
+          "metadata": {},
+          "prediction_confidence": 0.65,
+          "priority_level": "MEDIUM",
+          "risk_assessment": "Low priority",
+          "timestamp": "2026-01-20T15:31:18.324280"
+        },
+        {
+          "cve_id": "CVE-2024-1001",
+          "cvss_score": 5.1,
+          "epss_score": 0.08,
+          "exploitability_score": 15.0,
+          "metadata": {},
+          "prediction_confidence": 0.55,
+          "priority_level": "LOW",
+          "risk_assessment": "Minor issue",
+          "timestamp": "2026-01-20T15:31:18.324318"
+        },
+        {
+          "cve_id": "CVE-2024-1002",
+          "cvss_score": 8.5,
+          "epss_score": 0.6,
+          "exploitability_score": 72.0,
+          "metadata": {},
+          "prediction_confidence": 0.88,
+          "priority_level": "HIGH",
+          "risk_assessment": "Important fix",
+          "timestamp": "2026-01-20T15:31:18.324356"
+        },
+        {
+          "cve_id": "CVE-2024-1003",
+          "cvss_score": 4.3,
+          "epss_score": 0.05,
+          "exploitability_score": 10.5,
+          "metadata": {},
+          "prediction_confidence": 0.5,
+          "priority_level": "LOW",
+          "risk_assessment": "Informational",
+          "timestamp": "2026-01-20T15:31:18.324394"
+        }
+      ],
+      "previous_hash": "b63000538bd7fc24ead6751a69fdc962f0bdefc7305c735f21bb35f2ece9e61e",
+      "hash": "c3261acb18b62de7e88c07d3c8fb21d526cc3b193f14300b316f50f7bdb98f56",
+      "nonce": 0,
+      "record_count": 10
+    },
+    {
+      "index": 2,
+      "timestamp": "2026-01-20T15:31:18.325283",
+      "cve_records": [
+        {
+          "cve_id": "CVE-2024-1004",
+          "cvss_score": 9.2,
+          "epss_score": 0.75,
+          "exploitability_score": 80.0,
+          "metadata": {},
+          "prediction_confidence": 0.93,
+          "priority_level": "CRITICAL",
+          "risk_assessment": "Active threat",
+          "timestamp": "2026-01-20T15:31:18.325167"
+        }
+      ],
+      "previous_hash": "c3261acb18b62de7e88c07d3c8fb21d526cc3b193f14300b316f50f7bdb98f56",
+      "hash": "1a31bf4e5ee06bbd7fd7c83851141b798c6cf0b27e957b9a433d41ce12f6e745",
+      "nonce": 0,
+      "record_count": 1
+    }
+  ],
+  "pending_records": []
+}
